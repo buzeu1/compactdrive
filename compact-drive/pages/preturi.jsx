@@ -49,13 +49,13 @@ const Preturi = () => {
       badge: "Cutie‎‎ Automata"
     },
     {
-      category: "Volkswagen Golf 7",
+      category: "Golf 7",
       title: "CURS COMPLET Categoria B",
       price: "3000",
       priceVat: "(TVA inclus)",
       image: "/golf.jpeg",
-      details: [],
-      badge: null
+      details: ["An fabricație 2017" ],
+      badge: "Cutie Manuală"
     },
     {
       category: "Peugeot 308",
