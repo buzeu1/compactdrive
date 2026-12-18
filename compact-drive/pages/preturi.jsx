@@ -54,7 +54,7 @@ const Preturi = () => {
       price: "3000",
       priceVat: "(TVA inclus)",
       image: "/golf.jpeg",
-      details: ["An fabricație 2017" ],
+      details: ["An fabricație 2019" ],
       badge: "Cutie Manuală"
     },
     {
@@ -63,7 +63,7 @@ const Preturi = () => {
       price: "3000",
       priceVat: "(TVA inclus)",
       image: "/skoda.jpeg",
-      details: ["An fabricație 2021" ],
+      details: ["An fabricație 2023" ],
       badge: "Cutie Manuală"
     },
     {
