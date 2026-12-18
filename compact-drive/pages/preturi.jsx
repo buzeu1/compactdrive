@@ -58,6 +58,15 @@ const Preturi = () => {
       badge: "Cutie Manuală"
     },
     {
+      category: "Skoda Fabia",
+      title: "CURS COMPLET Categoria B",
+      price: "3000",
+      priceVat: "(TVA inclus)",
+      image: "/skoda.jpeg",
+      details: ["An fabricație 2021" ],
+      badge: "Cutie Manuală"
+    },
+    {
       category: "Peugeot 308",
       title: "CURS COMPLET Categoria B",
       price: "3000",
