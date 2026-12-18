@@ -94,15 +94,6 @@ const Preturi = () => {
       badge: "Cutie Manuală"
     },
     {
-      category: "Renault Megane",
-      title: "CURS COMPLET Categoria B",
-      price: "3000",
-      priceVat: "(TVA inclus)",
-      image: "/reno2.png",
-      details: ["An fabricație 2014" ],
-      badge: "Cutie Manuală"
-    },
-    {
       category: "Camion MAN",
       title: "CURS COMPLET Categoria C",
       price: "3000",

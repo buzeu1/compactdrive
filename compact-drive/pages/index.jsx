@@ -103,9 +103,11 @@ const CompactDrive = () => {
       vehicles: [
         "B - Peugeot 308 2016",
         "B - Peugeot 308 2015",
-        "B - Renault Megane 2014",
         "B - Renault Megane 2015",
         "B - Bmw Seria 1 2017",
+        "B - Toyota Auris 2016",
+        "B - Golf 7 2017",
+        "B - Skoda Fabia 2021",
         "B - Bmw X1 2014"
       ],
       color: "bg-gradient-to-br from-gray-900 to-gray-800"
@@ -388,7 +390,7 @@ const CompactDrive = () => {
                 "name": "Ce mașini folosiți pentru cursurile de conducere?",
                 "acceptedAnswer": {
                   "@type": "Answer",
-                  "text": "Folosim mașini moderne din anii 2014-2017: BMW Seria 1 (2017), BMW X1 (2014), Peugeot 308 (2015-2016), Renault Megane (2014-2015), și pentru categoria C/CE folosim MAN 2013."
+                  "text": "Folosim mașini moderne din anii 2014-2021: BMW Seria 1 (2017), BMW X1 (2014), Toyota Auris (2016), Golf 7 (2017), Skoda Fabia (2021), Peugeot 308 (2015-2016), Renault Megane (2015), și pentru categoria C/CE folosim MAN 2013."
                 }
               },
               {
