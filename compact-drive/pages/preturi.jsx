@@ -42,11 +42,20 @@ const Preturi = () => {
     {
       category: "Toyota Auris ",
       title: "CURS COMPLET Categoria B",
-      price: "2900",
+      price: "3000",
       priceVat: "(TVA inclus)",
       image: "/toyota.jpg",
       details: ["An fabricație 2016" ],
       badge: "Cutie‎‎ Automata"
+    },
+    {
+      category: "Volkswagen Golf 7",
+      title: "CURS COMPLET Categoria B",
+      price: "3000",
+      priceVat: "(TVA inclus)",
+      image: "/golf.jpeg",
+      details: [],
+      badge: null
     },
     {
       category: "Peugeot 308",
